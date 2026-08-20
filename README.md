@@ -1,0 +1,11 @@
+# dsh-ink-tools · 笔墨纸砚
+
+## 工具
+
+- `ink_tools`：笔墨纸砚：按参数返回书法学习方案。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-ink-tools
+```
